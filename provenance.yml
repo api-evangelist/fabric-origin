@@ -86,6 +86,9 @@ artifacts:
   heartbeat/2026-11-27.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-12-04.yml:
+    method: unknown
+    evidence: no authorship recorded
   integrations/_index.yml:
     method: generated
     evidence: carries an API Evangelist house phrase
@@ -95,7 +98,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-28T064118.yml:
+  kin/checks-2026-12-05T031613.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -146,21 +149,6 @@ artifacts:
   kin/score-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/score-2026-10-30T164151.yml:
-    method: generated
-    evidence: Kin Score snapshot written by score.rb
-  kin/score-2026-10-31T095417.yml:
-    method: generated
-    evidence: Kin Score snapshot written by score.rb
-  kin/score-2026-11-01T171331.yml:
-    method: generated
-    evidence: Kin Score snapshot written by score.rb
-  kin/score-2026-11-01T200237.yml:
-    method: generated
-    evidence: Kin Score snapshot written by score.rb
-  kin/score-2026-11-02T082323.yml:
-    method: generated
-    evidence: Kin Score snapshot written by score.rb
   kin/score-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
@@ -171,6 +159,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-11-28T064118.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-12-05T031613.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   lifecycle/fabric-origin-lifecycle.yml:
@@ -293,6 +284,9 @@ artifacts:
   overlays/fabric-origin-analytics-api-certification-overlay.yaml:
     method: derived
     evidence: declared in the artifact
+  overlays/fabric-origin-analytics-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/fabric-origin-captions-translations-api-overlay.yaml:
     method: generated
     evidence: declared in the artifact
@@ -302,13 +296,22 @@ artifacts:
   overlays/fabric-origin-celebrity-api-overlay.yaml:
     method: generated
     evidence: declared in the artifact
+  overlays/fabric-origin-celebrity-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/fabric-origin-common-api-certification-overlay.yaml:
     method: derived
+    evidence: declared in the artifact
+  overlays/fabric-origin-common-api-phrasing-overlay.yaml:
+    method: generated
     evidence: declared in the artifact
   overlays/fabric-origin-common-metadata-api-overlay.yaml:
     method: generated
     evidence: declared in the artifact
   overlays/fabric-origin-common-sense-media-api-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/fabric-origin-commonsense-api-phrasing-overlay.yaml:
     method: generated
     evidence: declared in the artifact
   overlays/fabric-origin-entertainment-api-certification-overlay.yaml:
@@ -317,34 +320,64 @@ artifacts:
   overlays/fabric-origin-entertainment-api-overlay.yaml:
     method: generated
     evidence: declared in the artifact
+  overlays/fabric-origin-entertainment-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/fabric-origin-fandango-api-certification-overlay.yaml:
     method: derived
     evidence: declared in the artifact
   overlays/fabric-origin-fandango-api-overlay.yaml:
     method: generated
     evidence: declared in the artifact
+  overlays/fabric-origin-fandango-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/fabric-origin-images-api-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/fabric-origin-images-api-phrasing-overlay.yaml:
     method: generated
     evidence: declared in the artifact
   overlays/fabric-origin-katch-media-api-overlay.yaml:
     method: generated
     evidence: declared in the artifact
+  overlays/fabric-origin-katchmedia-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/fabric-origin-metacritic-api-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/fabric-origin-metacritic-api-phrasing-overlay.yaml:
     method: generated
     evidence: declared in the artifact
   overlays/fabric-origin-rabbit-recommendations-api-overlay.yaml:
     method: generated
     evidence: declared in the artifact
+  overlays/fabric-origin-rabbitrecommendations-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/fabric-origin-rev-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/fabric-origin-rotten-tomatoes-api-overlay.yaml:
     method: generated
     evidence: declared in the artifact
+  overlays/fabric-origin-rottentomatoes-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/fabric-origin-tv-grid-online-api-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/fabric-origin-tvgrid-api-phrasing-overlay.yaml:
     method: generated
     evidence: declared in the artifact
   overlays/fabric-origin-video-analytics-api-overlay.yaml:
     method: generated
     evidence: declared in the artifact
   overlays/fabric-origin-videos-api-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/fabric-origin-videos-api-phrasing-overlay.yaml:
     method: generated
     evidence: declared in the artifact
   packages/fabric-origin-packages.yml:
